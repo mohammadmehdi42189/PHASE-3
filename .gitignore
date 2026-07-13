@@ -1,0 +1,6 @@
+phase3/build/
+phase3/results/
+phase3/report/generated/
+phase3/__pycache__/
+phase3/scripts/__pycache__/
+*.pyc
